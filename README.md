@@ -91,10 +91,3 @@ No environment variables required for the static frontend demo.
 ## License
 MIT
 
-## Collaborators
-To add collaborators on GitHub:
-1. Go to the repository page on GitHub.
-2. Click Settings → Collaborators & teams (or Manage access).
-3. Add people by GitHub username or email.
-
-If you need me to pre-populate collaborators, share their GitHub usernames.
