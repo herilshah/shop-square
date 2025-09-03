@@ -82,11 +82,7 @@ src/
 ## Environment
 No environment variables required for the static frontend demo.
 
-## Roadmap
-- Connect to backend (Node.js + MySQL + JWT)
-- Global state management for auth/cart
-- API integration and error states
-- Unit and integration tests
+
 
 ## License
 MIT
