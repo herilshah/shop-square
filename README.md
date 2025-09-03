@@ -1,46 +1,100 @@
-# Getting Started with Create React App
+# ShopSquare (Frontend)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+ShopSquare is a scalable multi-vendor marketplace frontend built with React + TypeScript and styled-components. It includes customer flows (browsing, cart, checkout, orders), vendor dashboards, and admin management pages.
 
-## Available Scripts
+## Tech Stack
+- React 18 + TypeScript
+- React Router v6
+- styled-components
+- lucide-react (icons)
 
-In the project directory, you can run:
+## Getting Started
 
-### `npm start`
+### Prerequisites
+- Node.js 18+ (or 20+)
+- npm 9+
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+### Install
+```bash
+npm install
+```
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+### Run Dev Server
+```bash
+npm start
+```
+If port 3000 is busy:
+```bash
+PORT=3001 npm start
+```
 
-### `npm test`
+### Build
+```bash
+npm run build
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Project Structure
+```text
+src/
+  components/
+    Button.tsx
+    Card.tsx
+    Input.tsx
+    Layout.tsx
+  pages/
+    auth/
+      Login.tsx
+      Register.tsx
+      Profile.tsx
+    customer/
+      Home.tsx
+      ShopDetails.tsx
+      ProductDetails.tsx
+      Cart.tsx
+      Checkout.tsx
+      MyOrders.tsx
+    vendor/
+      Dashboard.tsx
+      ShopSetup.tsx
+      ProductManagement.tsx
+      OrdersManagement.tsx
+    admin/
+      Dashboard.tsx
+      ManageUsers.tsx
+      ManageShops.tsx
+      Transactions.tsx
+  styles/
+    GlobalStyles.ts
+    theme.ts
+  App.tsx
+  index.tsx
+```
 
-### `npm run build`
+## Features
+- Dark theme with custom colors
+- Reusable UI components (Button, Input, Card, Layout)
+- Customer pages: Home, Shop Details, Product Details, Cart, Checkout, My Orders
+- Vendor pages: Dashboard, Shop Setup, Product Management, Orders Management
+- Admin pages: Dashboard, Manage Users, Manage Shops, Transactions
+- Routing with React Router v6
+- Responsive design
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Environment
+No environment variables required for the static frontend demo.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Roadmap
+- Connect to backend (Node.js + MySQL + JWT)
+- Global state management for auth/cart
+- API integration and error states
+- Unit and integration tests
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## License
+MIT
 
-### `npm run eject`
+## Collaborators
+To add collaborators on GitHub:
+1. Go to the repository page on GitHub.
+2. Click Settings → Collaborators & teams (or Manage access).
+3. Add people by GitHub username or email.
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+If you need me to pre-populate collaborators, share their GitHub usernames.
